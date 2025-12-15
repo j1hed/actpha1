@@ -1,3 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .dashboard-card {
+    @apply bg-white rounded-xl border border-gray-200 p-6 transition-all duration-300 hover:shadow-lg hover:-translate-y-1;
+  }
+  
+  .metric-value {
+    @apply text-4xl font-bold;
+  }
+  
+  .metric-label {
+    @apply text-gray-500 text-sm;
+  }
+  
+  .notification-badge {
+    @apply absolute -top-2 -right-2 bg-danger-500 text-white text-sm font-bold min-w-[20px] h-5 flex items-center justify-center rounded-full px-2 border-2 border-white shadow-lg;
+  }
+}
+
 body {
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
@@ -10,4 +32,15 @@ body {
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+/* Basic global styles */
+.site-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
 }
